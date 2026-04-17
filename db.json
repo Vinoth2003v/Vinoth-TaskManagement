@@ -1,0 +1,229 @@
+{
+  "users": [
+    {
+      "name": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin",
+      "role": "admin",
+      "id": "KS6C2iOC4rU"
+    },
+    {
+      "name": "manager",
+      "email": "manager@gmail.com",
+      "password": "manager",
+      "role": "user",
+      "id": "Gh2eeCkm_LY"
+    },
+    {
+      "name": "manager",
+      "email": "manager1@gmail.com",
+      "password": "manager",
+      "role": "manager",
+      "id": "M5pIHkAZ3WI"
+    },
+    {
+      "name": "member1",
+      "email": "member1@gmail.com",
+      "password": "member",
+      "role": "team",
+      "id": "B895fEaM_FM"
+    },
+    {
+      "name": "member2",
+      "email": "member2@gmail.com",
+      "password": "member",
+      "role": "team",
+      "id": "kP6bD9vefaE"
+    },
+    {
+      "name": "member3",
+      "email": "member3@gmail.com",
+      "password": "member",
+      "role": "team",
+      "id": "stZ9LyGLmRo"
+    },
+    {
+      "name": "manager01",
+      "email": "manager01@gmail.com",
+      "password": "manager",
+      "role": "manager",
+      "id": "kHIndFNFxs0"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Add data",
+      "assignedTo": "",
+      "dueDate": "2026-04-11",
+      "priority": "Medium",
+      "createdBy": "vijay@gmail.com",
+      "status": "Todo",
+      "id": "Gsu2ixEQhIQ"
+    },
+    {
+      "title": "Edit Code",
+      "assignedTo": "xyz@gmail.com",
+      "dueDate": "2026-04-12",
+      "priority": "Medium",
+      "createdBy": "vijay@gmail.com",
+      "status": "Todo",
+      "id": "1fbmAxUGdwc"
+    },
+    {
+      "title": "Coding",
+      "assignedTo": "xyz@gmail.com",
+      "dueDate": "2026-04-11",
+      "priority": "High",
+      "createdBy": "praveen@gmail.com",
+      "status": "Todo",
+      "id": "3a7ashJis4w"
+    },
+    {
+      "title": "Coding 3",
+      "assignedTo": "vinoth@gmail.com",
+      "dueDate": "2026-04-11",
+      "priority": "Medium",
+      "createdBy": "ajith@gmail.com",
+      "status": "Todo",
+      "id": "Bd1VyT6csgw"
+    },
+    {
+      "title": "Designing",
+      "assignedTo": "",
+      "dueDate": "2026-04-18",
+      "priority": "Medium",
+      "createdBy": "vinoth07@gmail.com",
+      "status": "Todo",
+      "id": "OYyRkhTDVJY"
+    },
+    {
+      "title": "Designing and Coding",
+      "assignedTo": "xyz@gmail.com",
+      "dueDate": "2026-04-19",
+      "priority": "Medium",
+      "createdBy": "aswin@gmail.com",
+      "status": "Todo",
+      "id": "Oq4-D8sWO2Q"
+    },
+    {
+      "title": "Programming",
+      "assignedTo": "vinoth@gmail.com",
+      "dueDate": "2026-04-20",
+      "priority": "Medium",
+      "createdBy": "aswin@gmail.com",
+      "status": "Todo",
+      "id": "GmqFXVOpnwY"
+    },
+    {
+      "title": "Editing ",
+      "assignedTo": "aswin@gmail.com",
+      "dueDate": "2026-04-19",
+      "priority": "Medium",
+      "createdBy": "manager@gmail.com",
+      "status": "Todo",
+      "id": "XNtJpYQg4IU"
+    },
+    {
+      "title": "Designing and Editing",
+      "assignedTo": "member01@gmail.com",
+      "dueDate": "2026-04-12",
+      "priority": "High",
+      "createdBy": "manager@gmail.com",
+      "status": "Todo",
+      "id": "ExYqa4tWPxE"
+    },
+    {
+      "title": "Editing and Designing",
+      "assignedTo": "user@gmail.com",
+      "dueDate": "2026-04-12",
+      "priority": "High",
+      "createdBy": "manager@gmail.com",
+      "status": "Todo",
+      "id": "zoHZF44tOJ8"
+    },
+    {
+      "title": "Programming",
+      "assignedTo": "member08@gmail.com",
+      "dueDate": "2026-04-12",
+      "priority": "Medium",
+      "createdBy": "manager@gmail.com",
+      "status": "Todo",
+      "id": "8kqNn-fYS7o"
+    },
+    {
+      "title": "Coding",
+      "assignedTo": "member08@gmail.com",
+      "dueDate": "2026-04-12",
+      "priority": "Medium",
+      "createdBy": "manager@gmail.com",
+      "status": "Todo",
+      "id": "xAJ_f1XyQu8"
+    },
+    {
+      "title": "coding",
+      "assignedTo": "",
+      "dueDate": "2026-04-17",
+      "priority": "Medium",
+      "createdBy": "user2@gmail.com",
+      "status": "Todo",
+      "description": "",
+      "category": "Uncategorized",
+      "labels": [],
+      "id": "OeQ0dIinn5o"
+    },
+    {
+      "title": "Editing",
+      "assignedTo": "member1@gmail.com",
+      "dueDate": "2026-04-18",
+      "priority": "Medium",
+      "createdBy": "manager01@gmail.com",
+      "status": "Todo",
+      "description": "",
+      "category": "Uncategorized",
+      "labels": [],
+      "id": "0c0G0V5V5TA"
+    }
+  ],
+  "notifications": [
+    {
+      "to": "member08@gmail.com",
+      "message": "You were assigned a new task: Programming",
+      "date": "2026-04-10T21:59:48.567Z",
+      "id": "U0z5yjjbjn8"
+    },
+    {
+      "to": "member08@gmail.com",
+      "message": "You were assigned a new task: Coding",
+      "date": "2026-04-10T22:16:20.465Z",
+      "id": "1Sn1GOezGZY"
+    },
+    {
+      "to": "member1@gmail.com",
+      "message": "📅 New Task Assigned: 'Editing' by manager01",
+      "date": "2026-04-16T19:49:54.980Z",
+      "id": "iH-G5CzC5_k"
+    },
+    {
+      "to": "manager01@gmail.com",
+      "message": "🆘 Help Requested: member1 needs help with task 'Editing'",
+      "date": "2026-04-16T19:50:23.262Z",
+      "id": "SF1hxRMUIcg"
+    }
+  ],
+  "systemSettings": {
+    "categories": [
+      "Development",
+      "Design",
+      "Marketing"
+    ],
+    "labels": [
+      "Urgent",
+      "Bug",
+      "Feature"
+    ],
+    "require2FA": false,
+    "sessionTimeout": "30m",
+    "id": "1"
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
